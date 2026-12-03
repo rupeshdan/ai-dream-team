@@ -1,0 +1,64 @@
+{
+  "projects": [
+    {
+      "id": "pulse-docs",
+      "name": "Contributor Docs Refresh",
+      "owner": "Mona Lisa",
+      "status": "on-track",
+      "priority": "high",
+      "recentActivity": "Merged onboarding guide updates",
+      "lastUpdated": "2026-11-30",
+      "summary": "Rewriting the getting-started docs so new contributors can ship a first PR in a day."
+    },
+    {
+      "id": "ci-speedup",
+      "name": "CI Pipeline Speedup",
+      "owner": "Hubot",
+      "status": "at-risk",
+      "priority": "high",
+      "recentActivity": "Caching experiment cut build time by 20% but broke two flaky tests",
+      "lastUpdated": "2026-12-01",
+      "summary": "Bringing pull request checks under ten minutes so reviews are not blocked waiting on CI."
+    },
+    {
+      "id": "a11y-audit",
+      "name": "Accessibility Audit and Remediation for the Contributor Portal and Community Discussion Boards",
+      "owner": "Octocat Accessibility Guild",
+      "status": "blocked",
+      "priority": "medium",
+      "recentActivity": "Waiting on design sign-off for new color tokens",
+      "lastUpdated": "2026-11-27",
+      "summary": "Fixing keyboard traps and low-contrast text found in the latest audit."
+    },
+    {
+      "id": "triage-bot",
+      "name": "Issue Triage Bot",
+      "owner": "Mona Lisa",
+      "status": "completed",
+      "priority": "low",
+      "recentActivity": "Released v1.0 and enabled on all repositories",
+      "lastUpdated": "2026-11-20",
+      "summary": "Automatically labels new issues so maintainers can find good first issues faster."
+    },
+    {
+      "id": "release-notes",
+      "name": "Release Notes Automation",
+      "owner": "Release Crew",
+      "status": "on-track",
+      "priority": "medium",
+      "recentActivity": "Drafted template for grouped changelog sections",
+      "lastUpdated": "2026-11-29",
+      "summary": "Generating readable release notes from merged pull request labels."
+    },
+    {
+      "id": "mentorship",
+      "name": "Mentorship Program Pilot",
+      "owner": "Community Team",
+      "status": "at-risk",
+      "priority": "low",
+      "recentActivity": "Only three mentors signed up so far",
+      "lastUpdated": "2026-11-25",
+      "summary": "Pairing first-time contributors with experienced maintainers for their first month."
+    }
+  ]
+}
